@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Topics — NFT Collection Project</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+      @font-face {
+        font-family: 'PT Sans';
+        src: url('fontbold.woff2') format('woff2'),
+          url('fontbold.woff') format('woff');
+        font-weight: bold;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'PT Sans';
+        src: url('fontbolditalic.woff2') format('woff2'),
+          url('fontbolditalic.woff') format('woff');
+        font-weight: bold;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'PT Sans';
+        src: url('fontitalic.woff2') format('woff2'),
+          url('fontitalic.woff') format('woff');
+        font-weight: normal;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'PT Sans';
+        src: url('fontregular.woff2') format('woff2'),
+          url('fontregular.woff') format('woff');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      .banner {
+        width: 900px;
+      }
+      body {
+        background-color: #eee;
+        font-family: PT Sans, sans-serif;
+        margin: 50px;
+        text-align: center;
+      }
+      .card {
+        background: #fefefe;
+        border-radius: 50px 50px 0 0;
+      }
+      .card img {
+        aspect-ratio: 1 / 1;
+        border-radius: 50px 50px 0 0;
+        display: block;
+        object-fit: cover;
+        width: 100%;
+      }
+      .container {
+        margin: 0 auto;
+        max-width: 900px;
+        padding: 10px 0 0;
+        width: 90%;
+      }
+      .copyright {
+        color: #333;
+        font-size: 18px;
+        line-height: 1.5;
+        min-height: 30px;
+        padding: 100px 15px 15px 15px;
+        text-align: center;
+      }
+      .description {
+        background: #fefefe;
+        color: #333;
+        font-size: 18px;
+        line-height: 1.5;
+        min-height: 80px;
+        padding: 15px;
+        text-align: left;
+      }
+      .details {
+        display: inline-block;
+      }
+      .gallery {
+        display: grid;
+        gap: 30px;
+        grid-template-columns: repeat(3, 1fr);
+      }
+      h1 {
+        color: #333;
+        font-size: 30px;
+        line-height: 1.5;
+        min-height: 45px;
+        padding: 20px 0 20px 0;
+        text-align: center;
+        width: 900px;
+      }
+      h2 {
+        color: #333;
+        font-size: 25px;
+        line-height: 1.5;
+        min-height: 40px;
+        padding: 20px 0 20px 0;
+        text-align: left;
+        width: 900px;
+      }
+      .link {
+        color: #4169e1;
+        text-decoration: none;
+      }
+      .logo {
+        width: 200px;
+      }
+      p {
+        color: #333;
+        font-size: 20px;
+        line-height: 1.5;
+        min-height: 30px;
+        padding: 0 0 20px 0;
+        text-align: left;
+        width: 900px;
+      }
+      .title {
+        background: #4a4a4a;
+        color: #fefefe;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+        padding: 15px;
+        text-align: center;
+      }
+      .title:hover {
+        background: #191970;
+        color: #87ceeb;
+      }
+      @media (max-width: 700px) {
+        .banner {
+          width: 600px;
+        }
+        .gallery {
+          grid-template-columns: 1fr;
+        }
+        h1 {
+          width: 600px;
+        }
+        h2 {
+          width: 600px;
+        }
+        .logo {
+          width: 150px;
+        }
+        p {
+          width: 600px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img class="logo" src="logo.png" alt="World Products Logo">
+    <br>
+    <img class="banner" src="banner.jpg" alt="World Products Banner">
+    <br>
+    <div class="details">
+      <h1>World Topics</h1>
+      <h2>Description</h2>
+      <p>Discover an expansive ecosystem of NFT collections designed to celebrate the rich tapestry of global identity. Spanning numerous countries across the globe, each collection introduces a vibrant roster of original characters that embody the spirit, traditions, and modern pulse of their respective nations.</p>
+      <p>Every digital collectible is thoughtfully crafted around twelve core pillars of human civilization. Collectors can explore pieces highlighting breathtaking architecture, classic and contemporary arts, traditional clothing, regional cuisine, and diverse natural landscapes. Beyond cultural aesthetics, the artwork weaves in compelling narratives drawn from pivotal moments in history, iconic music, global sports, influential politics, and sacred religion.</p>
+      <p>Bridging ancient heritage with the digital frontier, these collections also showcase breakthroughs in science, cutting-edge technology, and the rapidly evolving cryptoeconomy. Whether you are drawn to cultural storytelling, artistic rarity, or Web3 innovation, this interconnected series offers a meaningful way to collect and celebrate the world’s diversity.</p>
+      <h2>Collections</h2>
+    </div>
+    <br>
+    <div class="container">
+      <div class="gallery">
+        <div class="card">
+          <a href="worldcharacters/">
+            <img src="worldcharacters/cover.jpg" alt="World Characters">
+          </a>
+          <a class="link" href="worldcharacters/">
+            <div class="title">World Characters</div>
+          </a>
+          <div class="description">
+            <b>Chain:</b> Solana.
+            <br>
+            <b>Marketplace:</b> <a class="link" href="https://opensea.io/collection/world-characters/overview">OpenSea</a>.
+            <br>
+            <b>Items:</b> 100.
+            <br>
+            <b>Status:</b> Minting.
+            <br>
+            <b>Price:</b> 0.3 SOL.
+            <br>
+            <b>Start:</b> 2026-12-01.
+            <br>
+            <b>End:</b> 2027-01-01.
+          </div>
+        </div>
+        <div class="card">
+          <a href="worldproducts/">
+            <img src="worldproducts/cover.jpg" alt="World Characters">
+          </a>
+          <a class="link" href="worldproducts/">
+            <div class="title">World Products</div>
+          </a>
+          <div class="description">
+            <b>Chain:</b> <a class="link" href="https://polygonscan.com/address/0xf45c3f7d0ba78e471683149851127ff0de366cef">Polygon</a>.
+            <br>
+            <b>Marketplace:</b> <a class="link" href="https://opensea.io/collection/worldproducts/overview">OpenSea</a>.
+            <br>
+            <b>Items:</b> 200.
+            <br>
+            <b>Status:</b> Minting.
+            <br>
+            <b>Price:</b> 300 POL.
+            <br>
+            <b>Start:</b> 2026-12-01.
+            <br>
+            <b>End:</b> 2027-01-01.
+          </div>
+        </div>
+        <div class="card">
+          <a href="worldteens/">
+            <img src="worldteens/cover.jpg" alt="World Characters">
+          </a>
+          <a class="link" href="worldteens/">
+            <div class="title">World Teens</div>
+          </a>
+          <div class="description">
+            <b>Chain:</b> Base.
+            <br>
+            <b>Marketplace:</b> <a class="link" href="https://opensea.io/collection/worldteens/overview">OpenSea</a>.
+            <br>
+            <b>Items:</b> 200.
+            <br>
+            <b>Status:</b> Minting.
+            <br>
+            <b>Price:</b> 0.013 ETH.
+            <br>
+            <b>Start:</b> 2026-12-01.
+            <br>
+            <b>End:</b> 2027-01-01.
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 World Topics
+      </div>
+    </div>
+  </body>
+</html>
